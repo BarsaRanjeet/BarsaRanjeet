@@ -1,5 +1,5 @@
 # Hello 👋, I'm Ranjeet Barsa
-### Software enginner
+### software engineer
 
 - Built and maintained scalable APIs, microservices, and serverless systems
 - Strong focus on backend performance, reliability, and clean architecture
